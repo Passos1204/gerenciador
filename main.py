@@ -37,7 +37,7 @@ def adicionar_tarefa(titulo, prioridade="media"):
 
     A tarefa deve ser um dicionário com as chaves:
         - "titulo": o texto recebido no parâmetro `titulo`
-        - "concluida": deve começar como False
+        - "concluida": deve começaar como False
         - "prioridade": o texto recebido no parâmetro `prioridade`
 
     Depois de adicionar, exiba uma mensagem confirmando que a tarefa
